@@ -1,0 +1,34 @@
+{
+  "stages": [
+    {
+      "name": "Applied",
+      "candidates": 420,
+      "avg_days": 2
+    },
+    {
+      "name": "Screened",
+      "candidates": 210,
+      "avg_days": 4
+    },
+    {
+      "name": "Interview",
+      "candidates": 84,
+      "avg_days": 7
+    },
+    {
+      "name": "Final",
+      "candidates": 28,
+      "avg_days": 5
+    },
+    {
+      "name": "Offer",
+      "candidates": 14,
+      "avg_days": 3
+    },
+    {
+      "name": "Hired",
+      "candidates": 11,
+      "avg_days": 2
+    }
+  ]
+}
